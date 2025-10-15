@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Marksheet List</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <h1>Marksheet Records</h1>
+  <table>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Roll</th>
+      <th>Tamil</th>
+      <th>English</th>
+      <th>Maths</th>
+      <th>Science</th>
+      <th>Social</th>
+      <th>Total</th>
+      <th>View</th>
+      <th>Delete</th>
+    </tr>
+    <% data.forEach((row) => { %>
+      <tr>
+        <td><%= row.id %></td>
+        <td><%= row.name %></td>
+        <td><%= row.roll %></td>
+        <td><%= row.tamil %></td>
+        <td><%= row.english %></td>
+        <td><%= row.maths %></td>
+        <td><%= row.science %></td>
+        <td><%= row.social %></td>
+        <td><%= row.total %></td>
+        <td><a href="/select/<%= row.id %>" >select</a></td>
+        <td>
+          <form action="/delete/<%= row.id %>" method="POST" onsubmit="return confirm">
+            <button type="submit" class="btn-remove">Remove</button>
+          </form>
+       </td>
+
+     </tr>
+    <% }) %>
+  </table>
+</body>
+</html>

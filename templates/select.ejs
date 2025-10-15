@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Select Marksheet</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div>
+    <a href="/view" class="btn-back">Back to page</a>
+  </div>
+
+  <h1 style="text-align: center;">Marksheet Details</h1>
+  
+  <div class="details-container">
+    <p><strong>Name:</strong> <%= res.name %></p>
+    <p><strong>Roll:</strong> <%= res.roll %></p>
+    <p><strong>Tamil:</strong> <%= res.tamil %></p>
+    <p><strong>English:</strong> <%= res.english %></p>
+    <p><strong>Maths:</strong> <%= res.maths %></p>
+    <p><strong>Science:</strong> <%= res.science %></p>
+    <p><strong>Social:</strong> <%= res.social %></p>
+    <p><strong>Total:</strong> <%= res.total %></p>
+  </div>
+  <form action="">
+    <input type="text" value="<%= res.id %>" name="id" readonly>
+    <input type="text" value="<%= res.name %>" name="name">
+  </form>
+</body>
+</html>
